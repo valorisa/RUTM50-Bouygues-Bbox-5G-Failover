@@ -1,0 +1,6 @@
+*.tar.gz
+*.bin
+*.backup
+backup*
+secrets/
+.env
